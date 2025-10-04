@@ -1,0 +1,15 @@
+{
+  "modelo": "Buggy de Carreras RC 1:10",
+  "escala": "1:10",
+  "tipo": "Buggy de competición",
+  "motor": "Brushless 3650 3300KV",
+  "tracción": "4x4",
+  "suspensión": "Doble horquilla con amortiguadores de aceite",
+  "batería": "LiPo 7.4V 5000mAh",
+  "velocidad_maxima": "50 km/h",
+  "fabricante": "RC Pro Racing",
+  "año": "2023",
+  "peso": "2.5 kg",
+  "chasis": "Fibra de vidrio reforzada",
+  "diferenciales": "Tres diferenciales de bola"
+}
